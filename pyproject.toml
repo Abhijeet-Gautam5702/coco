@@ -1,0 +1,17 @@
+[project]
+name = "coco"
+version = "0.1.0"
+description = "A terminal based coding agent"
+readme = "README.md"
+authors = [
+    { name = "Abhijeet Gautam", email = "abhijeetgautam572@gmail.com" }
+]
+requires-python = ">=3.15.3"
+dependencies = []
+
+[project.scripts]
+coco = "coco:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
